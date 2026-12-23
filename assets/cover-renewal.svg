@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">续约与增购项目封面</title>
+  <desc id="desc">深灰背景上，左侧为增长曲线与柱状图，右侧为独立的 104% 续约完成率圆环，线条不遮挡数字。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111111"/>
+      <stop offset=".6" stop-color="#333333"/>
+      <stop offset="1" stop-color="#555555"/>
+    </linearGradient>
+    <linearGradient id="chart" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#a8a8a8"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <radialGradient id="ringCore" cx="34%" cy="24%" r="82%">
+      <stop offset="0" stop-color="#1b1b1b"/>
+      <stop offset="1" stop-color="#0d0d0d"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+
+  <g opacity=".13" stroke="#ffffff">
+    <path d="M0 180h1600M0 360h1600M0 540h1600M0 720h1600M0 900h1600" fill="none"/>
+    <path d="M228 0v1000M456 0v1000M684 0v1000M912 0v1000M1140 0v1000M1368 0v1000" fill="none"/>
+  </g>
+
+  <!-- Growth chart stays left of the metric ring -->
+  <path d="M90 760 C230 710 330 640 480 655 S690 590 780 500 L780 900 L90 900 Z" fill="#ffffff" opacity=".035"/>
+  <path d="M90 860H780" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/>
+  <path d="M90 760 C230 710 330 640 480 655 S690 590 780 500" fill="none" stroke="url(#chart)" stroke-width="22" stroke-linecap="round"/>
+
+  <g fill="#ffffff" stroke="#111111" stroke-width="8">
+    <circle cx="90" cy="760" r="15"/>
+    <circle cx="480" cy="655" r="15"/>
+    <circle cx="780" cy="500" r="15"/>
+  </g>
+
+  <g fill="#ff9dce" opacity=".26">
+    <rect x="105" y="786" width="68" height="64" rx="12"/>
+    <rect x="198" y="752" width="68" height="98" rx="12"/>
+    <rect x="291" y="718" width="68" height="132" rx="12"/>
+    <rect x="384" y="676" width="68" height="174" rx="12"/>
+  </g>
+
+  <circle cx="162" cy="190" r="58" fill="#ff9dce" opacity=".94"/>
+  <path d="m135 190 19 19 34-42" fill="none" stroke="#111111" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Metric sits on top, clearly separated from all chart lines -->
+  <g transform="translate(1120 490)">
+    <circle r="280" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="30"/>
+    <circle r="280" fill="none" stroke="#ff9dce" stroke-width="30" stroke-linecap="round" stroke-dasharray="1600 159" transform="rotate(-90)"/>
+    <circle r="170" fill="url(#ringCore)" stroke="#ffffff" stroke-opacity=".16" stroke-width="2"/>
+    <text x="0" y="20" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="96" font-weight="800" fill="#ffffff">104%</text>
+    <text x="0" y="66" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#ff9dce">RENEWAL</text>
+  </g>
+</svg>
